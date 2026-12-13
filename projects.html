@@ -1,13 +1,20 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muhammad Fahad Bashir | Projects</title>
+    <meta name="description" content="Muhammad Fahad Bashir: software engineer and AI researcher working on computer vision, trustworthy AI, and AI for education. Publications, projects, teaching, and CV.">
+    <meta name="author" content="Muhammad Fahad Bashir">
+    <meta property="og:title" content="Muhammad Fahad Bashir | Projects">
+    <meta property="og:description" content="Muhammad Fahad Bashir: software engineer and AI researcher working on computer vision, trustworthy AI, and AI for education. Publications, projects, teaching, and CV.">
+    <meta property="og:image" content="https://muhammadfahd.github.io/profile.jpg">
+    <meta property="og:url" content="https://muhammadfahd.github.io/projects.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <script src="script.js" defer></script>
 
     <!-- Google tag (gtag.js) -->
@@ -19,31 +26,34 @@
 
   gtag('config', 'G-B8ZJE2GND9');
 </script>
+    <!-- GoatCounter: public visit counter (footer) -->
+    <script data-goatcounter="https://muhammadfahd.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 
 
 </head>
 <body>
     <div class="portfolio-container">
         <aside class="sidebar">
-            <img src="profile.png" alt="Muhammad Fahad Bashir" class="profile-img">
+            <img src="profile.jpg" alt="Muhammad Fahad Bashir" class="profile-img" width="180" height="180">
             <h1>M Fahad Bashir</h1>
             <p class="title">Prospective Graduate Student</p>
-             <p class="subtitle">Software Engineer focused on AI, computer vision, and research-driven systems</p>
-            <p class="institution"><i class="fas fa-graduation-cap"></i> BS Software Engineering</p>
+            <p class="subtitle">Software Engineer focused on AI, computer vision, and research-driven systems</p>
+            <p class="institution"><i class="fas fa-graduation-cap"></i> MS Information Technology (in progress), Ghazi University</p>
+            <p class="institution"><i class="fas fa-graduation-cap"></i> BS Software Engineering, PMAS Arid Agriculture University</p>
 
             <div class="contact-links">
                 <a href="mailto:bashirfahad789@gmail.com"><i class="fas fa-envelope"></i> Email</a>
                 <a href="https://linkedin.com/in/mfahadbashir" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                <a href="https://github.com/mfahadbashir" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-                <a href="https://www.youtube.com/@mfahadbashir" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> YouTube</a>
+                <a href="https://github.com/muhammadfahd" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://scholar.google.com/citations?user=0ZKxx_EAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+                <a href="https://www.youtube.com/@mfahadbashir45" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> YouTube</a>
                 <a href="https://www.kaggle.com/muhammadfahadbashir" target="_blank" rel="noopener"><i class="fab fa-kaggle"></i> Kaggle</a>
-                <a href="https://scholar.google.com/citations?user=0ZKxx_EAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
                 <a href="https://www.slideshare.net/MuhammadFahadBashir3?itemsPerPage=18" target="_blank" rel="noopener"><i class="fab fa-slideshare"></i> SlideShare</a>
                 <a href="cv.pdf" download><i class="fas fa-file-arrow-down"></i> Download CV</a>
             </div>
 
             <div class="tag-cloud">
-                <span>Python</span><span>JavaScript</span><span>MERN</span><span>Computer Vision</span><span>Machine Learning</span>
+                <span>Computer Vision</span><span>Trustworthy AI</span><span>AI for Education</span><span>Machine Learning</span><span>Python</span>
             </div>
         </aside>
 
@@ -64,60 +74,57 @@
             </nav>
 
             <h2>Technical Projects</h2>
+            <p>These are the projects that best show my research interests. More are on GitHub.</p>
 
+            <div class="item-card">
+                <div class="item-meta"><span>Trustworthy AI</span><span>Hugging Face, BERT, DistilBERT, RoBERTa</span></div>
+                <h3>Fairness Across Transformer Models</h3>
+                <p>A comparative fairness study of BERT, DistilBERT, and RoBERTa. The sentiment-analysis task is held fixed so that any difference in predictions and fairness comes from the choice of model.</p>
+                <p class="project-note"><strong>Research relevance:</strong> fairness evaluation, model comparison, and responsible NLP.</p>
+                <a href="https://github.com/muhammadfahd/transformer-fairness-analysis" target="_blank" rel="noopener noreferrer" class="btn-action"><i class="fab fa-github"></i> GitHub Repo</a>
+            </div>
+            <div class="item-card">
+                <div class="item-meta"><span>NLP Research Portfolio</span><span>TF-IDF, Word2Vec, BERT, XAI</span></div>
+                <h3>Classical to Modern NLP</h3>
+                <p>Hands-on experiments that trace NLP from classical representations to transformers, with fairness and explainability analysis.</p>
+                <p class="project-note"><strong>Research relevance:</strong> explainability, representation learning, and reproducible experiments.</p>
+                <a href="https://github.com/muhammadfahd/classical-to-modern-nlp" target="_blank" rel="noopener noreferrer" class="btn-action"><i class="fab fa-github"></i> GitHub Repo</a>
+            </div>
+            <div class="item-card">
+                <div class="item-meta"><span>Explainable AI</span><span>LLMs, Software Security</span></div>
+                <h3>VulnLens: Explainable AI-Assisted Vulnerability Detection</h3>
+                <p>A research prototype that tests whether LLMs can help detect software vulnerabilities and explain them in language developers can act on.</p>
+                <p class="project-note"><strong>Research relevance:</strong> explainable AI and human-centred evaluation of LLM output.</p>
+                <a href="https://github.com/muhammadfahd/-VulnLens---Explainable-AI-Assisted-Software-Vulnerability-Detection" target="_blank" rel="noopener noreferrer" class="btn-action"><i class="fab fa-github"></i> GitHub Repo</a>
+            </div>
             <div class="item-card">
                 <div class="item-meta"><span>Final Year Project</span><span>MERN, TensorFlow.js, MediaPipe</span></div>
-                <h3>PhysioFlex - Real-Time Posture Training App</h3>
-                <p>Built a full-stack posture-training application that uses live camera input and edge computer vision to provide real-time movement feedback. I worked across the frontend camera workflow, pose-estimation integration, backend data model, and user progress logic.</p>
-                <p class="project-note"><strong>Research relevance:</strong> human-centered AI, computer vision, assistive health technology, and reliable feedback systems.</p>
-                <span class="btn-action disabled"><i class="fab fa-github"></i> Repository link pending</span>
+                <h3>PhysioFlex: Real-Time Posture Training App</h3>
+                <p>A full-stack posture-training application. It uses live camera input and on-device computer vision to give real-time feedback on movement. I worked on the camera workflow, the pose-estimation integration, the backend data model, and the logic that tracks user progress.</p>
+                <p class="project-note"><strong>Research relevance:</strong> human-centred AI, computer vision, assistive health technology, and reliable feedback systems.</p>
+
             </div>
-
-
             <div class="item-card">
-                <div class="item-meta"><span>Machine Learning</span><span>Python, ML, NumPy, </span></div>
-                <h3>Student Exam Score Prediction Using Supervised Machine Learning</h3>
-                <p>This project focuses on predicting students’ exam scores using supervised machine learning based on their academic, lifestyle, and behavioral attributes. </p>
-                <p class="project-note"><strong>Machine Learning</strong> Machine Learning, Supervised Learning, Random Forest</p>
-                <a href="https://github.com/muhammadfahd/Student-Exam-Score-Prediction-Using-Supervised-Machine-Learning-Random-Forest-Regression-" target="_blank" rel="noopener noreferrer" class="btn-action">
-                <i class="fab fa-github"></i> GitHub Repo
-                </a>
-            </div>
-
-
-
-
-
-
-
-            <div class="item-card">
-                <div class="item-meta"><span>Academic AI Tool (Hackathon)</span><span>Gradio, OpenAI, RAG</span></div>
-                <h3>ResearchHive - AI Academic Agent</h3>
-                <p>Developed an intelligent document-assistance tool for literature exploration, summary generation, and structured question answering over research PDFs. The project strengthened my interest in trustworthy AI tools that help students and researchers work with dense technical material.</p>
-                <p class="project-note"><strong>Research relevance:</strong> retrieval-augmented generation, document understanding, academic productivity, and evaluation of AI-generated summaries.</p>
-                <a href="https://lablab.ai/ai-hackathons/strawberry-reasoning-with-o1/team-alpha/researchhive" target="_blank" rel="noopener noreferrer" class="btn-action">
-                    <i class="fas fa-external-link-alt"></i> Demo
-                </a>
-            </div>
-
-            <div class="item-card">
-                <div class="item-meta"><span>Web Development - Chatbot</span><span>FastApi, LLM, Web</span></div>
-                <h3>Spice Garden AI Chatbot</h3>
-                <p>Developed an AI-powered restaurant web app with a professional landing page and intelligent chatbot assistant.</p>
-                <p class="project-note"><strong>Research relevance:</strong> Web Development, LLM Working, API</p>
-                <a href="https://github.com/muhammadfahd/spice-garden-chatbot" target="_blank" rel="noopener noreferrer" class="btn-action">
-                    <i class="fab fa-github"></i> GitHub Repo
-                </a>
+                <div class="item-meta"><span>AI for Agriculture (Hackathon)</span><span>OpenAI, Web, QR</span></div>
+                <h3>CropPassport AI</h3>
+                <p>A digital crop-traceability platform that lets small farmers record each crop&rsquo;s journey and generate a QR-linked Digital Crop Passport. Built for OpenAI Build Week.</p>
+                <p class="project-note"><strong>Research relevance:</strong> AI for low-resource settings and technology centred on farmers.</p>
+                <a href="https://github.com/muhammadfahd/crop-passport-ai" target="_blank" rel="noopener noreferrer" class="btn-action"><i class="fab fa-github"></i> GitHub Repo</a>
+                <a href="https://devpost.com/software/croppassport-ai" target="_blank" rel="noopener noreferrer" class="btn-action"><i class="fas fa-external-link-alt"></i> Devpost</a>
             </div>
 
             <!-- New GitHub callout section -->
-            <div class="more-projects-callout" style="text-align: center; margin-top: 40px; padding: 20px; border-top: 1px solid var(--border-color, #e0e0e0);">
+            <div class="more-projects-callout" style="text-align: center; margin-top: 40px; padding: 20px; border-top: 1px solid var(--border);">
                 <p style="font-size: 1.1rem; margin-bottom: 15px;">Looking for more?</p>
                 <a href="https://github.com/muhammadfahd" target="_blank" rel="noopener noreferrer" class="btn-action" style="display: inline-block;">
                     <i class="fab fa-github"></i> Explore more projects on my GitHub
                 </a>
             </div>
-
+            <footer class="site-footer">
+                <span>&copy; 2026 Muhammad Fahad Bashir</span>
+                <span>Last updated: December 2026</span>
+                <span id="visit-count" class="visit-count" hidden></span>
+            </footer>
         </main>
 
     

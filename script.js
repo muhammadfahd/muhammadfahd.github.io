@@ -33,6 +33,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
     applyTheme(getPreferredTheme());
 
+    // Small total-visits counter in the footer (GoatCounter).
+    // Stays hidden until the count loads, so nothing shows if the service is unavailable.
+    const visitEl = document.getElementById("visit-count");
+    if (visitEl && window.fetch) {
+        fetch("https://muhammadfahd.goatcounter.com/counter/TOTAL.json")
+            .then((r) => (r.ok ? r.json() : Promise.reject()))
+            .then((data) => {
+                if (data && data.count) {
+                    visitEl.textContent = data.count + " visits";
+                    visitEl.hidden = false;
+                }
+            })
+            .catch(() => {});
+    }
+
     if (!themeToggle) {
         return;
     }

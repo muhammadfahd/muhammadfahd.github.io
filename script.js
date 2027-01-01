@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
         fetch("https://muhammadfahd.goatcounter.com/counter/TOTAL.json")
             .then((r) => (r.ok ? r.json() : Promise.reject()))
             .then((data) => {
-                if (data && data.count) {
+                if (data && data.count && data.count !== "0") {
                     visitEl.textContent = data.count + " visits";
                     visitEl.hidden = false;
                 }

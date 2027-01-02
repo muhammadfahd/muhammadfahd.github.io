@@ -645,8 +645,10 @@ p {
         min-width: 0;
         width: fit-content;
     }
+}
 
-    .media-wrapper img.cert-img {
+/* Certificate images and text list */
+.media-wrapper img.cert-img {
     width: 100%;
     height: 100%;
     object-fit: cover; /* Ensures the certificate image scales neatly without distortion */
@@ -695,8 +697,6 @@ p {
     color: var(--text-muted);
     font-size: 0.85rem;
     margin-left: auto; /* Cleanly pushes the vendor name to the far right side */
-}
-
 }
 
 /* Footer with last-updated date and a small visit counter */
@@ -756,3 +756,255 @@ p {
     }
 }
 
+
+/* Certificates page: section heading, Credly banner and callouts */
+.additional-certs-section {
+    margin-top: 3rem;
+}
+
+.section-rule {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.5rem;
+}
+
+.verification-banner {
+    margin-top: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.verification-banner h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.2rem;
+}
+
+.verification-banner h3 i {
+    color: var(--accent);
+    margin-right: 0.5rem;
+}
+
+.verification-banner p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.verification-banner .banner-btn {
+    white-space: nowrap;
+    margin-top: 0;
+    flex-shrink: 0;
+}
+
+.page-callout {
+    text-align: center;
+    margin-top: 2.5rem;
+    padding: 1.25rem;
+    border-top: 1px solid var(--border);
+}
+
+.page-callout p {
+    font-size: 1.1rem;
+    margin-bottom: 0.9rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---------- Tablet and phone ---------- */
+@media (max-width: 900px) {
+    .sidebar {
+        padding: 1.25rem 1rem;
+    }
+
+    .profile-img {
+        width: 112px;
+        height: 112px;
+        margin-bottom: 0.6rem;
+    }
+
+    .sidebar h1 {
+        font-size: 1.45rem;
+    }
+
+    .subtitle {
+        margin-bottom: 0.5rem;
+    }
+
+    .institution {
+        margin-bottom: 0.35rem;
+        font-size: 0.85rem;
+        line-height: 1.45;
+    }
+
+    /* Contact links become a compact row of chips */
+    .contact-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 1rem 0;
+        margin: 1rem 0;
+    }
+
+    .contact-links a {
+        font-size: 0.85rem;
+        font-weight: 600;
+        padding: 0.4rem 0.75rem;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        background: var(--panel-soft);
+        min-height: 40px;
+    }
+
+    .tag-cloud {
+        margin-bottom: 0;
+    }
+
+    /* Navigation: every tab visible, no hidden sideways scrolling */
+    .tabs-nav {
+        align-items: flex-start;
+        overflow: visible;
+        margin-bottom: 1.5rem;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        white-space: normal;
+        overflow: visible;
+        gap: 0.35rem;
+    }
+
+    .nav-link {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.92rem;
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .theme-toggle {
+        flex-shrink: 0;
+        width: 40px;
+        height: 40px;
+    }
+
+    .scrollable-news-container {
+        max-height: 380px;
+    }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 560px) {
+    body {
+        line-height: 1.65;
+    }
+
+    .content-area {
+        padding: 1rem;
+    }
+
+    h2 {
+        font-size: 1.55rem;
+    }
+
+    h3 {
+        font-size: 1.12rem;
+    }
+
+    .item-card {
+        padding: 1rem;
+    }
+
+    .achievement-card,
+    .highlight-badge {
+        padding: 1rem;
+    }
+
+    /* News: date sits above its text instead of taking a tall column */
+    .news-date {
+        flex: 0 0 auto;
+    }
+
+    .news-feed-item {
+        gap: 0.2rem;
+    }
+
+    /* Buttons wrap neatly and are easy to tap */
+    .btn-action {
+        margin-right: 0.35rem;
+        min-height: 40px;
+    }
+
+    .pub-links a,
+    .pub-links summary {
+        padding: 0.4rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    /* Certificate cards: caption below the image so it stays readable */
+    .media-grid {
+        gap: 1rem;
+    }
+
+    .media-wrapper {
+        aspect-ratio: auto;
+    }
+
+    .media-wrapper img,
+    .media-wrapper img.cert-img {
+        aspect-ratio: 4 / 3;
+        height: auto;
+    }
+
+    .media-overlay {
+        position: static;
+        background: var(--panel-bg);
+        color: var(--text-main);
+        padding: 0.75rem 0.9rem;
+        border-top: 1px solid var(--border);
+    }
+
+    .media-overlay p {
+        color: var(--text-muted);
+    }
+
+    .media-wrapper:hover img {
+        transform: none;
+        opacity: 1;
+    }
+
+    .cert-text-list li {
+        flex-wrap: wrap;
+        gap: 0.15rem 0.6rem;
+        padding: 0.7rem 0.25rem;
+    }
+
+    .cert-vendor {
+        margin-left: 0;
+        flex-basis: 100%;
+        padding-left: 1.45rem;
+    }
+
+    .verification-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .verification-banner .banner-btn {
+        white-space: normal;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+
+    .visit-count {
+        margin-left: 0;
+    }
+}
